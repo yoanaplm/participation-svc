@@ -42,6 +42,7 @@ Java 21, Spring Boot 4.0.10, Spring Web MVC, Spring Data JPA, Bean Validation, M
    ./mvnw spring-boot:run
    ```
 3. It runs on http://localhost:8081.
+4. If your MySQL user has a password, set it in the environment variable DB_PASSWORD
 
 ## Tests
 

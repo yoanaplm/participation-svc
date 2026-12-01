@@ -20,8 +20,6 @@ public interface RegistrationRepository extends JpaRepository<Registration, UUID
     boolean existsByUserAndActivity(@Param("userId") UUID userId, @Param("activityId") UUID activityId);
 
 
-    @Query("select r from Registration as r where r.activityId = :activityId order by r.registeredAt")
-    List<Registration> findAllByActivity(@Param("activityId") UUID activityId);
 
     @Query("select r from Registration as r where r.activityId = :activityId and r.status = :status order by r.registeredAt")
     List<Registration> findByActivityAndStatusOrdered(@Param("activityId") UUID activityId, @Param("status") RegistrationStatus status);
